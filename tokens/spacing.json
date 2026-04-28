@@ -1,0 +1,24 @@
+{
+  "global": {
+    "borderRadius": {
+      "sm":   { "$value": "12px", "$type": "borderRadius" },
+      "md":   { "$value": "16px", "$type": "borderRadius" },
+      "lg":   { "$value": "20px", "$type": "borderRadius" },
+      "xl":   { "$value": "24px", "$type": "borderRadius", "$description": "Default card radius" },
+      "2xl":  { "$value": "28px", "$type": "borderRadius" },
+      "3xl":  { "$value": "32px", "$type": "borderRadius" },
+      "full": { "$value": "9999px", "$type": "borderRadius", "$description": "Pills, avatars" }
+    },
+    "blur": {
+      "glass": { "$value": "12px", "$type": "dimension", "$description": "Liquid glass backdrop blur" }
+    },
+    "spacing": {
+      "section-y":    { "$value": "7rem",    "$type": "dimension", "$description": "Default section vertical padding" },
+      "section-y-lg": { "$value": "9rem",    "$type": "dimension", "$description": "Large section padding (desktop)" },
+      "card-p":       { "$value": "2.5rem",  "$type": "dimension", "$description": "Card internal padding" },
+      "card-p-sm":    { "$value": "1.5rem",  "$type": "dimension", "$description": "Small card padding" },
+      "gap-cards":    { "$value": "1.5rem",  "$type": "dimension", "$description": "Gap between cards" },
+      "gap-elements": { "$value": "1rem",    "$type": "dimension", "$description": "Gap between elements" }
+    }
+  }
+}

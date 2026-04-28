@@ -1,0 +1,39 @@
+{
+  "global": {
+    "animation": {
+      "easing": {
+        "spring":  { "$value": "cubic-bezier(0.22, 1, 0.36, 1)", "$description": "Primary easing — spring-like, sharp entry" },
+        "smooth":  { "$value": "cubic-bezier(0.4, 0, 0.2, 1)",  "$description": "Standard smooth transition" },
+        "ease-in": { "$value": "cubic-bezier(0.4, 0, 1, 1)",    "$description": "Entry animations" }
+      },
+      "duration": {
+        "fast":   { "$value": "0.15s", "$description": "Hover states, color transitions" },
+        "normal": { "$value": "0.35s", "$description": "Card hover, transforms" },
+        "slow":   { "$value": "0.7s",  "$description": "Scroll reveal, page-enter" },
+        "glow":   { "$value": "3s",    "$description": "Neon glow pulse loop" },
+        "float":  { "$value": "5s",    "$description": "Float / levitate loop" }
+      },
+      "delay": {
+        "100": "0.1s",
+        "200": "0.2s",
+        "300": "0.3s",
+        "400": "0.4s",
+        "500": "0.5s",
+        "600": "0.6s",
+        "700": "0.7s",
+        "800": "0.8s",
+        "1000": "1s"
+      },
+      "stagger": { "$value": "0.12s", "$description": "Stagger between children in a list/grid" }
+    },
+    "keyframes": {
+      "fade-up":       "0%: opacity 0, y +32px → 100%: opacity 1, y 0",
+      "fade-in":       "0%: opacity 0 → 100%: opacity 1",
+      "scale-in":      "0%: opacity 0, scale 0.92 → 100%: opacity 1, scale 1",
+      "slide-left":    "0%: opacity 0, x +40px → 100%: opacity 1, x 0",
+      "glow-pulse":    "0%/100%: text-shadow 20px neon 60% → 50%: text-shadow 50px neon 100%",
+      "float":         "0%/100%: y 0 → 50%: y -10px",
+      "count-up-glow": "0%: opacity 0, blur 8px, y +20px → 100%: opacity 1, blur 0, y 0"
+    }
+  }
+}

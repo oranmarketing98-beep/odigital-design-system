@@ -1,0 +1,72 @@
+{
+  "$schema": "https://raw.githubusercontent.com/tokens-studio/figma-plugin/main/token.schema.json",
+  "global": {
+    "color": {
+      "bg": {
+        "$value": "#010828",
+        "$type": "color",
+        "$description": "Primary background — Deep Navy"
+      },
+      "neon": {
+        "$value": "#6FFF00",
+        "$type": "color",
+        "$description": "Primary accent — Neon Green (CTA, glow, highlights)"
+      },
+      "cream": {
+        "$value": "#EFF4FF",
+        "$type": "color",
+        "$description": "Primary text color — Off-white blue"
+      },
+      "cream-80": {
+        "$value": "#EFF4FFCC",
+        "$type": "color",
+        "$description": "Secondary text"
+      },
+      "cream-70": {
+        "$value": "#EFF4FFB3",
+        "$type": "color",
+        "$description": "Tertiary text / subtitles"
+      },
+      "cream-60": {
+        "$value": "#EFF4FF99",
+        "$type": "color",
+        "$description": "Muted text"
+      },
+      "cream-50": {
+        "$value": "#EFF4FF80",
+        "$type": "color",
+        "$description": "Placeholder / disabled"
+      },
+      "cream-40": {
+        "$value": "#EFF4FF66",
+        "$type": "color",
+        "$description": "Very muted / decorative"
+      },
+      "cream-30": {
+        "$value": "#EFF4FF4D",
+        "$type": "color",
+        "$description": "Ultra-muted"
+      },
+      "neon-70": {
+        "$value": "#6FFF00B3",
+        "$type": "color",
+        "$description": "Neon at 70% opacity"
+      },
+      "neon-40": {
+        "$value": "#6FFF0066",
+        "$type": "color",
+        "$description": "Neon border hover"
+      },
+      "neon-30": {
+        "$value": "#6FFF004D",
+        "$type": "color",
+        "$description": "Neon shadow / glow soft"
+      },
+      "neon-10": {
+        "$value": "#6FFF001A",
+        "$type": "color",
+        "$description": "Neon background subtle"
+      }
+    }
+  }
+}
